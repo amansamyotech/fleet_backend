@@ -125,7 +125,7 @@ async createBooking(createdto: CreateBookingDto) {
   const existingBooking = await this.prisma.booking.findFirst({
     where: {
       isDeleted: false,
-      tripStatus: { not: 'cancelled' },
+      tripStatus: { not: 'Cancelled' },
       OR: [
         {
           vehicleId,
